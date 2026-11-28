@@ -1,0 +1,4 @@
+Mô hình,AUC train,AUC test,Gini test,KS test
+Logistic Regression,0.828,0.733,0.466,0.469
+Random Forest,0.969,0.778,0.556,0.484
+XGBoost,0.986,0.754,0.507,0.446

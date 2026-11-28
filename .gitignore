@@ -1,0 +1,13 @@
+# Bí mật
+.env
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# Dữ liệu thô tải về (tái tạo bằng notebook 01)
+data/raw/
+*.zip
+# File khóa tạm của Excel
+~$*
